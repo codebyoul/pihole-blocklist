@@ -1,0 +1,37 @@
+# Base lists
+https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
+https://adaway.org/hosts.txt
+https://v.firebog.net/hosts/Easyprivacy.txt
+https://hostfiles.frogeye.fr/firstparty-trackers-hosts.txt
+https://raw.githubusercontent.com/blocklistproject/Lists/master/malware.txt
+
+# StevenBlack base (adware + malware + some tracking)
+https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
+
+# Apple Telemetry
+https://raw.githubusercontent.com/liamengland1/mischosts/refs/heads/master/apple-telemetry
+
+# Microsoft / Windows Telemetry
+https://raw.githubusercontent.com/liamengland1/mischosts/refs/heads/master/microsoft-telemetry
+https://raw.githubusercontent.com/kevle1/windows-telemetry-blocklist/refs/heads/master/windowsblock.txt
+https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/hosts/spy.txt
+
+# General privacy / tracking
+https://v.firebog.net/hosts/Easyprivacy.txt
+https://raw.githubusercontent.com/MoralCode/pihole-antitelemetry/refs/heads/main/telemetry-domains_beta.txt
+https://hostfiles.frogeye.fr/firstparty-trackers-hosts.txt
+
+# Zangado / Pihole telemetry
+https://raw.githubusercontent.com/zangadoprojets/pi-hole-blocklist/main/Telemetry.txt
+
+# BlocklistProject tracking
+https://raw.githubusercontent.com/blocklistproject/Lists/refs/heads/master/tracking.txt
+https://raw.githubusercontent.com/blocklistproject/Lists/refs/heads/master/tracking.ip
+
+# Sefinek telemetry forks
+https://blocklist.sefinek.net/generated/v1/0.0.0.0/tracking-and-telemetry/0Zinc/easyprivacy.fork.txt
+https://blocklist.sefinek.net/generated/v1/0.0.0.0/tracking-and-telemetry/frogeye/firstparty-trackers-hosts.txt
+https://blocklist.sefinek.net/generated/v1/0.0.0.0/tracking-and-telemetry/MajkiIT/adguard-mobile-host.fork.txt
+https://blocklist.sefinek.net/generated/v1/0.0.0.0/tracking-and-telemetry/neodevpro/host.fork.txt
+https://blocklist.sefinek.net/generated/v1/0.0.0.0/tracking-and-telemetry/quidsup/trackers-hosts.fork.txt
+https://blocklist.sefinek.net/generated/v1/0.0.0.0/tracking-and-telemetry/sefinek.hosts.txt
